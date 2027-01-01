@@ -1,34 +1,17 @@
-# Pradyumna — Interactive Portfolio v2
+# Pradyumna Butle
 
-A responsive personal portfolio with three visual themes: Minimal Studio, Liquid Glass, and Neo Arcade.
+[View the live portfolio](https://pradyumna2005.github.io/Portfolio/)
 
-## Features
+The site includes an interactive sample of the Career Interest Analyzer and a task filter demo. Both run entirely in the browser.
 
-- Theme picker with remembered selection
-- Responsive navigation and accessible keyboard controls
-- Custom animated cursor on fine-pointer devices
-- Magnetic buttons and hover tilt effects
-- Dynamic skill filtering
-- Scroll reveals and reduced-motion support
-- Integrated portrait photograph (assets/profile.png) with animated glass frame
+## Local preview
 
-## Getting started
+Run `python -m http.server 5500 --bind 127.0.0.1` from this directory and open http://127.0.0.1:5500/. No build step or dependencies are needed.
 
-1. Your portrait is already included at `assets/profile.png`. **Important:** publishing this repository makes the photograph publicly accessible; remove or replace it before pushing if you do not want that.
-2. Open `index.html` in a browser, or run `python -m http.server 5500` in this folder and visit http://localhost:5500.
-3. Edit your skills in `script.js` and your biography and project information in `index.html`.
+## Checks
 
-This project uses plain HTML, CSS, and JavaScript. Google Fonts requires an internet connection; system font fallbacks work offline.
+- Move the sliders to 4 and 3 to see the highest preparation level.
+- Select Open to see only Build filter. The counter should still show 2 of 3 complete.
+- Check keyboard navigation and the stacked layout on a narrow screen.
 
-## Accessibility
-
-Keyboard focus styles, skip link, semantic sections, mobile menu ARIA state, reduced-motion support, and cursor effects limited to mouse-like pointers.
-
-## Next steps
-
-Add verified projects and real contact details when ready. No backend, tracking, or contact form is included.
-
-
-## Portrait interaction
-
-The photograph is stored at `assets/profile.png`. Drag the liquid-glass droplets around the portrait; tap/click or press Enter to pop them. Use Reset droplets to start over. No additional libraries are needed.
+GitHub Pages serves the site from this repository. The portrait is at `assets/profile.png`.
